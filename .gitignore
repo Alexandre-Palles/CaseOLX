@@ -1,0 +1,19 @@
+# Base do case: não pode ir para o repositório público
+data/raw/
+data/download/
+data/processed/
+*.zip
+
+# Material pessoal de estudo (podcast, roteiro): não faz parte da entrega
+material_estudo/
+
+# Ambiente e chaves
+.venv/
+venv/
+.env
+__pycache__/
+.pytest_cache/
+
+# Arquivos locais
+.claude/
+entrega/
